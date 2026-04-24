@@ -128,3 +128,16 @@
     @apply font-sans;
   }
 }
+
+@media print {
+  @page {
+    size: 4in 6in portrait; 
+    margin: 0; 
+  }
+
+  body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    background-color: white !important;
+  }
+}
